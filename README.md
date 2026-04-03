@@ -49,7 +49,7 @@ Download `ArcTracker.exe` from the [Releases](../../releases) page. No Python ne
 ### Option 2: Run from source
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/arc-tracker.git
+git clone https://github.com/OogleOG/arc-tracker.git
 cd arc-tracker
 pip install keyboard requests Pillow pystray
 python arc_tracker.py
